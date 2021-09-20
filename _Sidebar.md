@@ -1,5 +1,5 @@
 * [Home page](Home)
 * Quick Starts
-  * [Getting started](Getting started)
+  * [Getting Started] (Start)
   * [Samples](Samples)
 
